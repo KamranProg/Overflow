@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Overflow.AppHost", "Overflow.AppHost\Overflow.AppHost.csproj", "{15E54C94-0438-4404-AD93-2E999CF39CDC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Overflow.ServiceDefaults", "Overflow.ServiceDefaults\Overflow.ServiceDefaults.csproj", "{CA657051-41A2-46B7-B114-E95368A9FF43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15E54C94-0438-4404-AD93-2E999CF39CDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15E54C94-0438-4404-AD93-2E999CF39CDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15E54C94-0438-4404-AD93-2E999CF39CDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15E54C94-0438-4404-AD93-2E999CF39CDC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA657051-41A2-46B7-B114-E95368A9FF43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA657051-41A2-46B7-B114-E95368A9FF43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA657051-41A2-46B7-B114-E95368A9FF43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA657051-41A2-46B7-B114-E95368A9FF43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
